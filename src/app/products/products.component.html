@@ -1,0 +1,16 @@
+<app-header />
+<div>
+
+    <input placeholder="Search by Product Name" class="form-control  m-5 w-50" [(ngModel)]="searchKey" type="search" name="" id="">
+    <div class="row m-5">
+        @for (item of productInfo | search:searchKey; track $index ) {
+        <div class="col-lg-3 card" (click)="viewProduct(item.id)">
+            <img class="img-fluid"
+                [src]="item.thumbnail" alt="">
+            <h6 class="text-center">{{item.title}}</h6>
+        </div>
+        }
+
+
+    </div>
+</div>

@@ -1,0 +1,17 @@
+<app-header />
+<div>
+    <div class="row">
+        <div class="col-lg-6 p-5">
+            <img class="img-fluid p-5" [src]="productInfo.thumbnail" alt="">
+
+        </div>
+        <div class="col-lg-6 p-5 mt-5">
+            <h1>{{productInfo.title}}</h1>
+            <p>{{productInfo.description}}</p>
+            <h3>Price :${{productInfo.price}}</h3>
+            <button class="btn btn-danger">Buy Now</button>
+            
+        </div>
+
+    </div>
+</div>
